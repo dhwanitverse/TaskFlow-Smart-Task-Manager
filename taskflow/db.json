@@ -1,0 +1,48 @@
+{
+  "auth": {
+    "users": [
+      {
+        "id": 1,
+        "name": "John Doe",
+        "email": "john@example.com",
+        "password": "password123"
+      },
+      {
+        "id": 2,
+        "name": "Jane Smith",
+        "email": "jane@example.com",
+        "password": "password456"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Complete project setup",
+      "description": "Set up React + Vite + Tailwind",
+      "status": "completed"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Build dashboard UI",
+      "description": "Create responsive dashboard with task list",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "Add authentication",
+      "description": "Implement login and registration",
+      "status": "completed"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "title": "API integration",
+      "description": "Connect frontend to backend",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "/auth/login": "/auth/users",
+  "/auth/signup": "/auth/users",
+  "/auth/profile": "/auth/users",
+  "/tasks": "/tasks"
+}
